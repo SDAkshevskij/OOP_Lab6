@@ -1,0 +1,12 @@
+Murder --------
+Attacker: ork Ork_0 95 365
+Killed: slaver Slaver_2 110 328
+
+Murder --------
+Attacker: ork Ork_0 95 365
+Killed: slaver Slaver_0 68 401
+
+Murder --------
+Attacker: ork Ork_3 130 169
+Killed: druid Druid_0 76 222
+

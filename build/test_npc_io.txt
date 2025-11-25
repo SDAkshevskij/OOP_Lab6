@@ -1,0 +1,4 @@
+3
+druid Druid1 1 2
+ork Ork1 3 4
+slaver Slaver1 5 6
